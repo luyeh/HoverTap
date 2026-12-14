@@ -19,23 +19,31 @@ HoverTap is a Windows dwell clicker. Rest the pointer on a target for about half
 > 这里先放上使用指南。Windows 压缩包发布后会出现在上方的 Releases 页面。  
 > This guide is available first. The Windows ZIP will appear under Releases when published.
 
-## 那天，我只想少点几下鼠标 · How it started
+## 期末补网课，先累的是食指 · How it started
 
-有一天，我在电脑上做选择题。选答案，移到页面底部，点提交，再点下一题。来来回回点了好多次，食指真的有点累了。
+说来有点不好意思，HoverTap 的起因是我在期末补网课，抄答案抄累了。
 
-One day I was working through a set of practice questions. Pick an answer, move to the bottom of the page, click Submit, click Next. After enough rounds of that, my clicking finger was tired.
+A slightly embarrassing confession. I made HoverTap because I got tired of copying answers while catching up on an online course at the end of the semester.
 
-最早的版本可以记住几个坐标，依次点过去。可下一道题的选项换了位置，我还得在左右两个窗口之间来回看。坐标记得再准，也猜不到我下一次想点哪里。
+我把两个窗口并排放着，右边看答案，左边点选项、点提交、点下一题。然后回到右边，点一下「下一题」。
 
-The first version remembered a few coordinates and clicked them in order. Then the options moved, and I needed to switch between two windows. A list of coordinates couldn’t tell where I wanted to go next.
+I had two windows side by side. Check the answer on the right, pick it on the left, click Submit, click Next. Then back to the right to click Next over there, too.
 
-**可我的鼠标已经指在那里了呀。**
+一道题也就点这么几下。问题是，期末攒下来的题实在太多了。点到后来，我连按一下左键都嫌累。
 
-**But I was already pointing right at it.**
+A few clicks per question sounded like nothing. Then I saw how many questions I’d left until the end of the semester. Eventually, even pressing the mouse button felt like a chore.
 
-于是就有了 HoverTap。现在我最喜欢的细节，是点完以后可以把手停在原地。哪怕“提交”刚刚变成了“下一题”，我也可以先看看解析，等自己想好了再动。
+一开始我想，弄个连点器不就行了？结果第一版做出来，鼠标倒是能自己点了，可它只会点我提前记好的几个位置。下一题换个选项，我还得重新教它一遍。
 
-That’s how HoverTap came about. My favorite detail is what happens after a click. Even if Submit turns into Next under the pointer, I can leave my hand still and read the explanation at my own pace.
+My first thought was to make an auto-clicker. It worked, as long as the next answer happened to be in exactly the same spot. Otherwise, I had to teach it where to click all over again.
+
+**我自己挪鼠标就行啊。挪到哪儿，停一下，能不能帮我点一下？**
+
+**I’m happy to move the mouse myself. Could it just click once wherever I stop?**
+
+这就是 HoverTap。至于为什么停着只点一次？因为「提交」和「下一题」偏偏长在同一个地方。
+
+That’s HoverTap. Why just one click? Because Submit and Next happened to be in exactly the same spot.
 
 ## 先看一眼，再决定要不要点 · Try it without clicking
 
