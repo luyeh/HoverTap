@@ -15,9 +15,9 @@ HoverTap 是一款 Windows 悬停点击工具。把指针移到想点的地方�
 
 HoverTap is a Windows dwell clicker. Rest the pointer on a target for about half a second and it clicks once. Take as long as you like to think. It won’t click again until you move away.
 
-> **发布进度 · Availability**  
-> 这里先放上使用指南。Windows 压缩包发布后会出现在上方的 Releases 页面。  
-> This guide is available first. The Windows ZIP will appear under Releases when published.
+> **[下载 Windows 免安装版 · Download for Windows](https://github.com/luyeh/HoverTap/releases/download/v0.3.0-preview/HoverTap-0.3.0-Windows.zip)**　·　[完整源码 · Full source](https://github.com/luyeh/HoverTap/releases/download/v0.3.0-preview/HoverTap-0.3.0-full-source.zip)  
+> 解压后运行 `HoverTap.exe`，默认只预演。首次使用建议先打开 `practice.html`。  
+> Extract the ZIP and launch `HoverTap.exe`. Preview is on by default. Try `practice.html` first.
 
 ## 期末补网课，先累的是食指 · How it started
 
